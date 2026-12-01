@@ -58,5 +58,5 @@ optWTP <- function(pr,
                               utils = utils,
                               nlevIN = nlevIN,
                               weight = NULL,
-                              FC = FALSE))
+                              FC = FC))
 }
